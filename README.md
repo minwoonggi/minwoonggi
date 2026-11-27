@@ -31,11 +31,4 @@
 
 </p>
 
-
-<h3> Dev Records </h3>
-
-
-  <img src="http://mazassumnida.wtf/api/v2/generate_badge?boj=d34sda334" height="150"/>
-
-
 </div>
